@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GanchoGO - Cuélgalo seguro y limpio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .hero-bg { background: linear-gradient(135deg, #0a3d2e 0%, #1a5c45 100%); }
+    .product-card { transition: all 0.4s ease; }
+    .product-card:hover { transform: translateY(-15px); box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25); }
+    .modal { animation: modalPop 0.3s ease; }
+    @keyframes modalPop { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+    .preview-product { filter: drop-shadow(0 25px 25px rgb(0 0 0 / 0.3)); }
+  </style>
+</head>
+<body class="bg-zinc-50 font-sans">
+
+  <!-- Hero con urgencia -->
+  <header class="hero-bg text-white py-20 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <!-- Urgencia banner -->
+      <div class="inline-flex items-center gap-2 bg-red-500 text-white text-sm font-bold px-6 py-2 rounded-full mb-6 animate-pulse">
+        <i class="fas fa-fire"></i>
+        ¡EDICIÓN LIMITADA! HASTA AGOTAR EXISTENCIAS
+      </div>
+
+      <div class="flex justify-center mb-6">
+        <img src="https://i.imgur.com/8zqKz9P.png" alt="GanchoGO Logo" class="h-24">
+      </div>
+      <h1 class="text-5xl md:text-6xl font-bold mb-4">Cuélgalo seguro y limpio</h1>
+      <p class="text-xl md:text-2xl text-orange-200 max-w-2xl mx-auto">
+        El gancho plegable que protege tu bolso de la suciedad y los robos
+      </p>
+      <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#productos" class="bg-orange-500 hover:bg-orange-600 px-10 py-4 rounded-full font-semibold text-lg transition">
+          Ver productos
+        </a>
+        <a href="https://wa.me/573146197032?text=Hola%20quiero%20más%20información%20de%20GanchoGO" 
+           target="_blank" 
+           class="bg-white text-emerald-900 hover:bg-gray-100 px-10 py-4 rounded-full font-semibold text-lg transition flex items-center justify-center gap-2">
+          <i class="fab fa-whatsapp text-2xl"></i> Comprar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Productos -->
+  <section id="productos" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-zinc-900 mb-4">Nuestros GanchoGO</h2>
+        <p class="text-xl text-zinc-600">Elige la versión perfecta para ti</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12">
+
+        <!-- GanchoGo Lite -->
+        <div class="product-card bg-white border border-zinc-200 rounded-3xl overflow-hidden relative">
+          <div class="absolute top-6 left-6 bg-emerald-500 text-white px-5 py-1 rounded-full text-sm font-bold flex items-center gap-1">
+            <i class="fas fa-check"></i> LITE
+          </div>
+          <div class="h-80 bg-gradient-to-br from-emerald-700 to-emerald-900 flex items-center justify-center p-8">
+            <img src="https://i.imgur.com/placeholder-lite.png" alt="GanchoGo Lite" class="max-h-80 drop-shadow-2xl">
+          </div>
+          <div class="p-8">
+            <div class="flex justify-between items-center mb-4">
+              <span class="text-4xl font-bold text-emerald-700">$29.900</span>
+              <span class="text-red-500 text-sm font-semibold flex items-center gap-1"><i class="fas fa-fire"></i> ¡POCAS UNIDADES!</span>
+            </div>
+            <h3 class="text-3xl font-semibold mb-2">GanchoGo Lite</h3>
+            <p class="text-zinc-600 mb-6">Soporta hasta 15 kg • Ideal para bolsos medianos • Ultra ligero (150g)</p>
+            
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-center gap-3"><i class="fas fa-check text-emerald-500"></i> Soporta 15 kg</li>
+              <li class="flex items-center gap-3"><i class="fas fa-check text-emerald-500"></i> Diseño plegable</li>
+              <li class="flex items-center gap-3"><i class="fas fa-check text-emerald-500"></i> Aleación de aluminio ligero</li>
+              <li class="flex items-center gap-3"><i class="fas fa-check text-emerald-500"></i> Base antideslizante</li>
+            </ul>
+
+            <button onclick="abrirPersonalizacion('Lite')" 
+                    class="w-full bg-zinc-900 hover:bg-black text-white py-4 rounded-2xl font-semibold mb-3">
+              Personalizar mi GanchoGO Lite
+            </button>
+            <a href="https://wa.me/573146197032?text=Hola,%20quiero%20comprar%20el%20GanchoGo%20Lite" 
+               target="_blank"
+               class="block text-center bg-emerald-600 hover:bg-emerald-700 text-white py-4 rounded-2xl font-semibold">
+              Comprar por WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- GanchoGo Pro -->
+        <div class="product-card bg-white border border-zinc-200 rounded-3xl overflow-hidden relative">
+          <div class="absolute top-6 left-6 bg-orange-500 text-white px-5 py-1 rounded-full text-sm font-bold flex items-center gap-1">
+            <i class="fas fa-check"></i> PRO
+          </div>
+          <div class="absolute top-6 right-6 bg-red-500 text-white px-5 py-1 rounded-full text-sm font-bold flex items-center gap-1">
+            <i class="fas fa-fire"></i> MÁS VENDIDO
+          </div>
+          <div class="h-80 bg-gradient-to-br from-zinc-800 to-black flex items-center justify-center p-8">
+            <img src="https://i.imgur.com/placeholder-pro.png" alt="GanchoGo Pro" class="max-h-80 drop-shadow-2xl">
+          </div>
+          <div class="p-8">
+            <div class="flex justify-between items-center mb-4">
+              <span class="text-4xl font-bold text-orange-600">$39.900</span>
+              <span class="text-red-500 text-sm font-semibold flex items-center gap-1"><i class="fas fa-fire"></i> ¡POCAS UNIDADES!</span>
+            </div>
+            <h3 class="text-3xl font-semibold mb-2">GanchoGo Pro</h3>
+            <p class="text-zinc-600 mb-6">Soporta hasta 25 kg • Acero inoxidable reforzado • Para uso intensivo</p>
+            
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Soporta 25 kg</li>
+              <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Acero inoxidable premium</li>
+              <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Máxima durabilidad</li>
+              <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Base antideslizante reforzada</li>
+            </ul>
+
+            <button onclick="abrirPersonalizacion('Pro')" 
+                    class="w-full bg-zinc-900 hover:bg-black text-white py-4 rounded-2xl font-semibold mb-3">
+              Personalizar mi GanchoGO Pro
+            </button>
+            <a href="https://wa.me/573146197032?text=Hola,%20quiero%20comprar%20el%20GanchoGo%20Pro" 
+               target="_blank"
+               class="block text-center bg-orange-600 hover:bg-orange-700 text-white py-4 rounded-2xl font-semibold">
+              Comprar por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section class="py-20 bg-zinc-100">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-zinc-900">Lo que dicen nuestros clientes</h2>
+        <p class="text-zinc-600 mt-3">Más de 1.200 personas ya están usando GanchoGO</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Testimonio 1 -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm">
+          <div class="flex text-orange-400 mb-4">
+            ★★★★★
+          </div>
+          <p class="text-zinc-700 italic mb-6">"¡Me cambió la vida! Ya no dejo mi bolso en el suelo. Súper resistente y se ve elegante. Lo recomiendo 100%."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-emerald-200 rounded-full flex items-center justify-center text-emerald-700 font-bold">AM</div>
+            <div>
+              <p class="font-semibold">Ana María López</p>
+              <p class="text-sm text-zinc-500">Estudiante - Bogotá</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonio 2 -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm">
+          <div class="flex text-orange-400 mb-4">
+            ★★★★☆
+          </div>
+          <p class="text-zinc-700 italic mb-6">"El Pro es una bestia. Sostiene mi mochila pesada sin problema. Lo llevo todos los días al trabajo y se ve como nuevo."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-orange-200 rounded-full flex items-center justify-center text-orange-700 font-bold">CR</div>
+            <div>
+              <p class="font-semibold">Carlos Rodríguez</p>
+              <p class="text-sm text-zinc-500">Ingeniero - Medellín</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonio 3 -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm">
+          <div class="flex text-orange-400 mb-4">
+            ★★★★★
+          </div>
+          <p class="text-zinc-700 italic mb-6">"Personalicé el mío con mi inicial y quedó hermoso. Mis amigas me preguntan dónde lo compré. Calidad premium."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-purple-200 rounded-full flex items-center justify-center text-purple-700 font-bold">LB</div>
+            <div>
+              <p class="font-semibold">Laura Benítez</p>
+              <p class="text-sm text-zinc-500">Diseñadora - Cali</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personalización Avanzada (Modal) -->
+  <div id="modalPersonalizacion" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-50">
+    <div class="modal bg-white max-w-2xl w-full mx-4 rounded-3xl overflow-hidden">
+      <div class="px-8 pt-8 pb-6 border-b flex items-center justify-between">
+        <h3 class="text-3xl font-bold" id="modalTitulo">Personaliza tu GanchoGO</h3>
+        <button onclick="cerrarModal()" class="text-4xl text-zinc-400 hover:text-zinc-600">×</button>
+      </div>
+
+      <div class="p-8">
+        <!-- Vista previa avanzada -->
+        <div class="bg-zinc-900 rounded-3xl p-8 mb-8 flex justify-center">
+          <div id="previewContainer" class="relative w-64 h-64 bg-gradient-to-br from-zinc-700 to-zinc-800 rounded-3xl flex items-center justify-center overflow-hidden border-4 border-white">
+            <!-- Vista previa dinámica -->
+            <div id="previewText" class="absolute text-white text-center font-bold text-4xl opacity-90 pointer-events-none"></div>
+            <img id="previewImage" src="" class="hidden max-h-40 rounded-2xl shadow-xl" alt="Imagen personalizada">
+            <div id="previewDefault" class="text-zinc-400 text-center">
+              <i class="fas fa-grip-lines-vertical text-6xl mb-4"></i>
+              <p class="text-sm">Tu diseño aparecerá aquí</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-6">
+          <!-- Opción Texto -->
+          <div onclick="seleccionarTipo('texto')" id="opcionTexto" class="cursor-pointer border-2 border-emerald-500 bg-emerald-50 rounded-2xl p-6 text-center">
+            <i class="fas fa-font text-4xl text-emerald-600 mb-3"></i>
+            <p class="font-semibold text-emerald-700">Agregar grabado de texto</p>
+            <p class="text-sm text-emerald-600">Nombre, iniciales, frase...</p>
+          </div>
+
+          <!-- Opción Imagen -->
+          <div onclick="seleccionarTipo('imagen')" id="opcionImagen" class="cursor-pointer border-2 border-zinc-300 hover:border-zinc-400 rounded-2xl p-6 text-center">
+            <i class="fas fa-image text-4xl text-zinc-500 mb-3"></i>
+            <p class="font-semibold">Subir tu imagen o logo</p>
+            <p class="text-sm text-zinc-500">PNG o JPG - máximo 2 MB</p>
+            <input type="file" id="fileInput" accept="image/*" class="hidden" onchange="previsualizarImagen(event)">
+          </div>
+        </div>
+
+        <div id="textoContainer" class="mt-8">
+          <label class="block text-sm font-medium mb-2">Texto a grabar</label>
+          <input id="inputTexto" type="text" maxlength="20" placeholder="Ej: María • 2026 • Mamá" 
+                 class="w-full border border-zinc-300 rounded-2xl px-5 py-4 focus:outline-none focus:border-emerald-500 text-lg"
+                 onkeyup="actualizarPreview()">
+        </div>
+
+        <div id="imagenContainer" class="mt-8 hidden">
+          <button onclick="document.getElementById('fileInput').click()" 
+                  class="w-full border border-dashed border-zinc-400 rounded-2xl py-6 text-zinc-500 hover:text-zinc-700 flex flex-col items-center">
+            <i class="fas fa-cloud-upload-alt text-3xl mb-2"></i>
+            Haz clic para subir tu imagen
+          </button>
+        </div>
+
+        <div class="mt-10 flex gap-4">
+          <button onclick="cerrarModal()" 
+                  class="flex-1 py-4 border border-zinc-300 rounded-2xl font-semibold">Cancelar</button>
+          <button onclick="aplicarPersonalizacion()" 
+                  class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white py-4 rounded-2xl font-semibold">
+            Aplicar personalización
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-zinc-950 text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <p class="text-2xl font-bold mb-2">GanchoGO</p>
+      <p class="text-zinc-400">Cuélgalo seguro y limpio © 2026</p>
+      <p class="mt-6 text-sm text-zinc-500">Hecho con ❤️ para que tus bolsos siempre estén seguros</p>
+      <p class="text-xs text-zinc-600 mt-8">Número de contacto: +57 314 619 7032</p>
+    </div>
+  </footer>
+
+  <script>
+    let productoActual = '';
+
+    function abrirPersonalizacion(version) {
+      productoActual = version;
+      document.getElementById('modalTitulo').textContent = `Personaliza tu GanchoGO ${version}`;
+      document.getElementById('modalPersonalizacion').classList.remove('hidden');
+      document.getElementById('modalPersonalizacion').classList.add('flex');
+      
+      // Reset preview
+      resetPreview();
+    }
+
+    function cerrarModal() {
+      const modal = document.getElementById('modalPersonalizacion');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function seleccionarTipo(tipo) {
+      if (tipo === 'texto') {
+        document.getElementById('opcionTexto').classList.add('border-emerald-500', 'bg-emerald-50');
+        document.getElementById('opcionImagen').classList.remove('border-emerald-500', 'bg-emerald-50');
+        document.getElementById('textoContainer').classList.remove('hidden');
+        document.getElementById('imagenContainer').classList.add('hidden');
+      } else {
+        document.getElementById('opcionImagen').classList.add('border-emerald-500', 'bg-emerald-50');
+        document.getElementById('opcionTexto').classList.remove('border-emerald-500', 'bg-emerald-50');
+        document.getElementById('imagenContainer').classList.remove('hidden');
+        document.getElementById('textoContainer').classList.add('hidden');
+      }
+    }
+
+    function actualizarPreview() {
+      const texto = document.getElementById('inputTexto').value;
+      const previewText = document.getElementById('previewText');
+      const previewDefault = document.getElementById('previewDefault');
+      const previewImage = document.getElementById('previewImage');
+
+      previewImage.classList.add('hidden');
+      previewDefault.classList.add('hidden');
+      previewText.textContent = texto || '';
+      previewText.style.fontSize = texto.length > 10 ? '1.75rem' : '2.5rem';
+    }
+
+    function previsualizarImagen(e) {
+      const file = e.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function(ev) {
+          const previewImage = document.getElementById('previewImage');
+          const previewText = document.getElementById('previewText');
+          const previewDefault = document.getElementById('previewDefault');
+
+          previewImage.src = ev.target.result;
+          previewImage.classList.remove('hidden');
+          previewText.textContent = '';
+          previewDefault.classList.add('hidden');
+        };
+        reader.readAsDataURL(file);
+      }
+    }
+
+    function resetPreview() {
+      document.getElementById('previewText').textContent = '';
+      document.getElementById('previewImage').classList.add('hidden');
+      document.getElementById('previewDefault').classList.remove('hidden');
+      document.getElementById('inputTexto').value = '';
+      document.getElementById('fileInput').value = '';
+    }
+
+    function aplicarPersonalizacion() {
+      const texto = document.getElementById('inputTexto').value;
+      const fileInput = document.getElementById('fileInput');
+      
+      let mensaje = `¡Personalización aplicada al GanchoGO ${productoActual}!\n\n`;
+      if (texto) mensaje += `Texto grabado: "${texto}"\n`;
+      if (fileInput.files[0]) mensaje += `Imagen subida correctamente\n`;
+      
+      mensaje += `\nAhora solo falta que hagas tu pedido por WhatsApp. ¿Listo?`;
+      
+      alert(mensaje);
+      cerrarModal();
+      
+      // Scroll suave a los botones de compra
+      setTimeout(() => {
+        document.getElementById('productos').scrollIntoView({ behavior: 'smooth' });
+      }, 800);
+    }
+
+    // Cerrar modal con ESC
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        const modal = document.getElementById('modalPersonalizacion');
+        if (modal && !modal.classList.contains('hidden')) cerrarModal();
+      }
+    });
+  </script>
+</body>
+</html>
